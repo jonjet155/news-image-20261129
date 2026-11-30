@@ -18,6 +18,11 @@ to 180px, small panels back up 20px so the ALSO ON header + lines 16-17 and
 #32 are clear of the card bottoms (MISTAKES.md 127); hero text spacing
 tightened by 17px so hero 1 still fits in 230px. No story, wording, font or
 numbering change. 46 stories, all dated Sunday 29 November 2026.
+v6 (1 Dec 2026): COPY-TOP kevin round — data hero for Spain (donut 186 +
+5-segment seat bar with UPN's 2 as its own gold segment + WHY IT MATTERS
+box), stat chip in every card header, 6-anchor UTC ticker, Haiti #47 as
+ALSO ON 47 (new Caribbean region, 11 regions). 47 stories, all dated
+Sunday 29 November 2026.
 Copies the entry image next to this file into $MAKEFUN_OUTPUT_DIR
 (fallback /output) and prints its size.
 """
