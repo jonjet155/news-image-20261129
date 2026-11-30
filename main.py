@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """news-image-20261129 entry runner (stdlib only).
 
+v2.1 (30 Nov 2026): entry.png fix — ALSO ON #43 Shenzhou-23 undocks
+(Reuters, Sun 29 Nov) replaces the wrong-dated Costa Rica/Albanese item
+(Thu 26 Nov, moved to the DATE CHECK left-outs); regions now 10, not 11.
 Copies the entry image next to this file into $MAKEFUN_OUTPUT_DIR
 (fallback /output) and prints its size.
 """
