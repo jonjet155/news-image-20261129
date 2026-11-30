@@ -5,6 +5,9 @@ v4 (30 Nov 2026): legibility round — bigger hero scenes, a drawn mini scene
 in every small panel, no ticker strip, dark numbers band + region strip below
 the panels, 5-marker one-line UTC timeline, 15 map pins (no dots), 3-row
 DATE CHECK. 46 stories, all dated Sunday 29 November 2026.
+v4.1 (30 Nov 2026): one-marker fix — UTC timeline "23:26 Sánchez concedes"
+corrected to "22:20" (BBC: conceded shortly after 23:20 Madrid local =
+22:20 UTC); nothing else changed.
 Copies the entry image next to this file into $MAKEFUN_OUTPUT_DIR
 (fallback /output) and prints its size.
 """
