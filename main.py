@@ -8,6 +8,11 @@ DATE CHECK. 46 stories, all dated Sunday 29 November 2026.
 v4.1 (30 Nov 2026): one-marker fix — UTC timeline "23:26 Sánchez concedes"
 corrected to "22:20" (BBC: conceded shortly after 23:20 Madrid local =
 22:20 UTC); nothing else changed.
+v5 (30 Nov 2026): breadth + density round — 4 story swaps (Sweden, Moldova,
+Ecuador, Venezuela in), red banner strip + numbers band + region strip back
+at the top, map dots restored for ALSO ON 16-46, small-panel scenes enlarged
+to ~37% of panel height, Spain hero deck carries the Trump/Milei/Meloni
+reactions. 46 stories, all dated Sunday 29 November 2026.
 Copies the entry image next to this file into $MAKEFUN_OUTPUT_DIR
 (fallback /output) and prints its size.
 """
