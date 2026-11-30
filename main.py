@@ -13,6 +13,11 @@ Ecuador, Venezuela in), red banner strip + numbers band + region strip back
 at the top, map dots restored for ALSO ON 16-46, small-panel scenes enlarged
 to ~37% of panel height, Spain hero deck carries the Trump/Milei/Meloni
 reactions. 46 stories, all dated Sunday 29 November 2026.
+v5.1 (30 Nov 2026): overlap fix ONLY — hero height back to 230px, map back
+to 180px, small panels back up 20px so the ALSO ON header + lines 16-17 and
+#32 are clear of the card bottoms (MISTAKES.md 127); hero text spacing
+tightened by 17px so hero 1 still fits in 230px. No story, wording, font or
+numbering change. 46 stories, all dated Sunday 29 November 2026.
 Copies the entry image next to this file into $MAKEFUN_OUTPUT_DIR
 (fallback /output) and prints its size.
 """
